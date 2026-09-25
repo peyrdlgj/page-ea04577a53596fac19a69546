@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.xn--mielink-sx8lt421a.com/sitemap.xml
